@@ -21,9 +21,15 @@ Mega 2560 - RC RC2 Bluetooth Serial Bridge
   * IR non contact thermometer for rear tire temperature
   * U-blox NEO-M8N - 18 Hz 
 
-Uno - Canbus Logger
+Uno - Dedicated Canbus Logger
 * MCP2515 
   * Logs all packets to SD card 
+
+OBDLink MX
+* Used to Send canbus packets to RC via BT ELM327
+
+Acceptable start. Was mounted on the tail and wobbled a ton.
+No redundancy for RC2
 
 ### V2
 
