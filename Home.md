@@ -1,6 +1,6 @@
 [Racechrono Spreadsheet](https://docs.google.com/spreadsheets/d/1Tn1NUKs-iS0VNayEWnzZ38CHXNaqZsz723aXRCn4e_U/edit?usp=sharing)
 
-Bare Bones
+## Bare Bones
 * [M9N Ublox (M9N-5883)](https://www.amazon.com/gp/product/B08TB17BK7/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B08TB17BK7&linkCode=as2&tag=regressiontesting-20&linkId=c92bc444d8ec6e1d04ca994fad6fe632)
   * 25Hz GPS with compass
   * Alternative: [SAM-M8Q](https://amzn.to/3EI2jjI)
@@ -8,7 +8,7 @@ Bare Bones
 * [HC-05](https://amzn.to/3EIYF9r)
   * Used to transmit the GPS / RC2 / RC3 data to RaceChrono
 
-Light Build (Everything in Bare Bones Build plus)
+## Light Build (Everything in Bare Bones Build plus)
 * Arduino Mega / [Clone](https://amzn.to/3o2R6V4)
   * Super advantageous over an Uno due to the 3 hardware serials
     * The arduino is used as a serial bridge - usb for the arduino's serial, bluetooth, open log and gps
@@ -37,7 +37,7 @@ Light Build (Everything in Bare Bones Build plus)
   * Datalogger
     * GPS
     * Canbus
-Full (Everything in Light + Bare Bones Build plus)
+## Full (Everything in Light + Bare Bones Build plus)
 * Arduino Uno / [Clone](https://amzn.to/3zzrTnx)
   * Used to run the MCP2515 shield with the default sample sketch
 * [CAN-BUS Shield V2](https://amzn.to/3hYA9XU) 
@@ -46,7 +46,7 @@ Full (Everything in Light + Bare Bones Build plus)
 * [OpenLog](https://amzn.to/2ZergmE)
   * Again we are lazy and want full 115200 bps logging
 
-Useful Reading / Sources:
-https://racechrono.com/forum/discussion/1911/datalogging-on-bmw-s1000rr-r-2013-2018
-https://github.com/aollin/racechrono-ble-diy-device
-https://www.seanfoley.blog/bmw-s1000r-motorcycle-canbus-hacking/
+# Useful Reading / Sources:
+[https://racechrono.com/forum/discussion/1911/datalogging-on-bmw-s1000rr-r-2013-2018](https://racechrono.com/forum/discussion/1911/datalogging-on-bmw-s1000rr-r-2013-2018)
+[https://github.com/aollin/racechrono-ble-diy-device](https://github.com/aollin/racechrono-ble-diy-device)
+[https://www.seanfoley.blog/bmw-s1000r-motorcycle-canbus-hacking](https://www.seanfoley.blog/bmw-s1000r-motorcycle-canbus-hacking)
