@@ -1,14 +1,14 @@
 # Overarching Goals
-The S1000XR has a canbus network. I would like to send that data to Racechrono
+The BMW S1000XR has a canbus network. I would like to send that data to Racechrono
 
 The PIDs that I care about fire at 100 Hz (or every 10 ms). I'd like to capture all the data at that rate.
 
 ## Hardware History
-### V1
+### V1 - ELM327, RC3
 
 Mega 2560 - RC RC2 Bluetooth Serial Bridge
-* RC2 sentences
-  * IR non contact thermometer for rear tire temperature
+* RC3 sentences
+  * BNO080 IMU - Attempt for Lean Angle
   * U-blox NEO-M8N - 18 Hz 
 
 Uno - Dedicated Canbus Logger
@@ -19,20 +19,52 @@ OBDLink MX
 * Used to Send canbus packets to RC via BT ELM327
 
 Acceptable start. Was mounted on the tail and wobbled a ton.
-No redundancy for RC2
+No redundancy for gps data
 
-### V2
+### V2 - ELM327, RC3
 
-Dual transmitter sources for redundancy
+Mega 2560 - RC RC2 Bluetooth Serial Bridge
+* RC3 sentences
+  * IR non contact thermometer for rear tire temperature
+  * U-blox NEO-M9N - 25 Hz 
 
-Mega 2560 
-RC2 sentences
-IR non contact thermometer for rear tire temperature
-U-blox NEO-M8N - 18 Hz 
+Mega 2560 - RC RC2 Bluetooth Serial Bridge
+* RC3 sentences
+  * BNO080 IMU - Depreciated, reading from lean angle sensor on bike
+  * U-blox NEO-M8N - 18 Hz 
 
+Uno - Dedicated Canbus Logger
+* MCP2515 
+  * Logs all packets to SD card 
 
-RC2 sentences
-25 Hz ublox m9n
+OBDLink MX
+* Used to Send canbus packets to RC via BT ELM327
+
+Dual transmitter sources for gps redundancy
+
+### V2.5 - ELM327, RC3, RRT BLE
+
+Mega 2560 - RC RC2 Bluetooth Serial Bridge
+* RC3 sentences
+  * IR non contact thermometer for rear tire temperature
+  * U-blox NEO-M9N - 25 Hz 
+
+Mega 2560 - RC RC2 Bluetooth Serial Bridge
+* RC3 sentences
+  * BNO080 IMU - Depreciated, reading from lean angle sensor on bike
+  * U-blox NEO-M8N - 18 Hz 
+
+Uno - Dedicated Canbus Logger
+* MCP2515 
+  * Logs all packets to SD card 
+
+OBDLink MX
+* Used to Send canbus packets to RC via BT ELM327
+
+ResjaRubberTrack
+* IR Temperature and suspension
+
+Added ResjaRubberTrack
 
 ### V3
 
