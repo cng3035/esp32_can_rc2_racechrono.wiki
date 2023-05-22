@@ -13,17 +13,27 @@ The PIDs that I care about fire at 100 Hz or every 10 ms. I'd like to capture al
 
 Overall, the bluetooth implementation in Racechono seems to be the most tolerant to disconnects (will attempt to reconnect) and is trivial to initially pair and connect for sessions.
 
-## History
+## Hardware History
 ### V1
 
-RC2 sentences with IR 
-18 Hz ublox m8n
+Mega 2560 - RC RC2 Bluetooth Serial Bridge
+* RC2 sentences
+  * IR non contact thermometer for rear tire temperature
+  * U-blox NEO-M8N - 18 Hz 
+
+Uno - Canbus Logger
+* MCP2515 
+  * Logs all packets to SD card 
 
 ### V2
 
-Dual units
-RC2 sentences with IR 
-18 Hz ublox m8n
+Dual transmitter sources for redundancy
+
+Mega 2560 
+RC2 sentences
+IR non contact thermometer for rear tire temperature
+U-blox NEO-M8N - 18 Hz 
+
 
 RC2 sentences
 25 Hz ublox m9n
