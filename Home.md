@@ -1,5 +1,6 @@
 # Goals
 I would like to log data from an S1000XR and send that data to Racechrono
+
 The PIDs that I care about fire at 100 Hz or every 10 ms. I'd like to capture at that rate
 
 ## All the things that didn't work for me:
