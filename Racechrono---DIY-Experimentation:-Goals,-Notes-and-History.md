@@ -4,7 +4,7 @@ The BMW S1000XR has a canbus network. I would like to send that data to Racechro
 The PIDs that I care about fire at 100 Hz (or every 10 ms). I'd like to capture all the data at that rate.
 
 ## Hardware History
-### V1 - ELM327, RC3
+### Version 1 - ELM327, RC3
 
 Mega 2560 - RC RC2 Bluetooth Serial Bridge
 * RC3 sentences
@@ -21,7 +21,7 @@ OBDLink MX
 Acceptable start. Was mounted on the tail and wobbled a ton.
 No redundancy for gps data
 
-### V2 - ELM327, RC3
+### Version 2 - ELM327, RC3
 
 Mega 2560 - RC RC2 Bluetooth Serial Bridge
 * RC3 sentences
@@ -42,31 +42,41 @@ OBDLink MX
 
 Dual transmitter sources for gps redundancy
 
-### V2.5 - ELM327, RC3, RRT BLE
+### Version 2.5 - ELM327, RC3, RRT BLE
 
-Mega 2560 - RC RC2 Bluetooth Serial Bridge
+Mega 2560 - GPS M9N + IR
 * RC3 sentences
   * IR non contact thermometer for rear tire temperature
   * U-blox NEO-M9N - 25 Hz 
 
-Mega 2560 - RC RC2 Bluetooth Serial Bridge
+Mega 2560 - GPS M8N
 * RC3 sentences
   * BNO080 IMU - Depreciated, reading from lean angle sensor on bike
   * U-blox NEO-M8N - 18 Hz 
 
-Uno - Dedicated Canbus Logger
-* MCP2515 
-  * Logs all packets to SD card 
-
-OBDLink MX
-* Used to Send canbus packets to RC via BT ELM327
+Uno - Unchanged
+OBDLink MX  - Unchanged
 
 ResjaRubberTrack
-* IR Temperature and suspension
+* IR Temperature and suspension for rear wheel
+
+Changlog:
+* Added ResjaRubberTrack
+* Reading from lean angle sensor on bike
+
+### Version 3
+
+
+Mega 2560 - GPS M9N + IR
+* RC3 sentences
+  * IR non contact thermometer for rear tire temperature - removed due to sensor hardware failure
+
+Mega 2560 - GPS M8N  - Unchanged
+Uno - Unchanged
+OBDLink MX  - Unchanged
+ResjaRubberTrack  - Unchanged
 
 Added ResjaRubberTrack
-
-### V3
 
 So, after all that experimentation, I stuck with using an ublox NEO-M9N @ 25 Hz and an Arduino DUE that was acting like a canbus aggregator / bridge to an OBDLink LX. The DUE would hardware filter for the PIDs I was interested in on CAN0 (bike side), then combine the interesting bytes into a single fake "master" PID on CAN1 so the OBDLink could just look for that single PID and spit them out as fast as possible. It worked ok, nearly 75 Hz, but there was still dataloss when the OBDLink would get stopped by racechrono and also many packets would make their way to racechrono but not get parsed. The reason I stuck with it was the OBDLink would enable videos to render with the correct channel name label and gauge types in Racechrono (and not with analog channels on a DIY device).
 
