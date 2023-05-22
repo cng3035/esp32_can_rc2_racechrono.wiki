@@ -1,7 +1,8 @@
 # Goals
 I would like to log data from an S1000XR and send that data to Racechrono
 
-The PIDs that I care about fire at 100 Hz or every 10 ms. I'd like to capture at that rate
+The PIDs that I care about fire at 100 Hz or every 10 ms. I'd like to capture all the data at that rate.
+
 
 ## All the things that didn't work for me:
 1. BLE: Tried nRF52840 code (from Anitti, Timur and my own), ESP32-S3 dual core code by Joe, my own custom ESP32 code on a resjacan, and many other iterations. All had message rates which were too low and variable. 35-50 Hz max achieved.
@@ -12,7 +13,27 @@ The PIDs that I care about fire at 100 Hz or every 10 ms. I'd like to capture at
 
 Overall, the bluetooth implementation in Racechono seems to be the most tolerant to disconnects (will attempt to reconnect) and is trivial to initially pair and connect for sessions.
 
+## History
+### V1
+
+RC2 sentences with IR 
+18 Hz ublox m8n
+
+### V2
+
+Dual units
+RC2 sentences with IR 
+18 Hz ublox m8n
+
+RC2 sentences
+25 Hz ublox m9n
+
+### V3
+
 So, after all that experimentation, I stuck with using an ublox NEO-M9N @ 25 Hz and an Arduino DUE that was acting like a canbus aggregator / bridge to an OBDLink LX. The DUE would hardware filter for the PIDs I was interested in on CAN0 (bike side), then combine the interesting bytes into a single fake "master" PID on CAN1 so the OBDLink could just look for that single PID and spit them out as fast as possible. It worked ok, nearly 75 Hz, but there was still dataloss when the OBDLink would get stopped by racechrono and also many packets would make their way to racechrono but not get parsed. The reason I stuck with it was the OBDLink would enable videos to render with the correct channel name label and gauge types in Racechrono (and not with analog channels on a DIY device).
+
+
+### V5
 
 But now, with the release of the v8.0 beta, you can now assign arbitrary analog channels to various visualizations. I went back to my code base to hack together "native" esp32 BT RFCOMM Serial RC2 proof of concept and it seems to working well and sending data at nearly 100hz. Not track tested yet but it has worked well on the canbus emulator on the test bench and also on the bike. An Esp32 (either a resjacan or T-CAN485) is plugged into the bike's canbus and uses interrupts for the 4 PIDs I care about. It parses, calculates and stores channel values and fires off a RC2 message each time a 100Hz PID is parsed.
 
