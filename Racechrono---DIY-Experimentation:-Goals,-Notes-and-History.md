@@ -23,7 +23,7 @@ No redundancy for gps data
 
 ### Version 2 - ELM327, RC3
 
-Mega 2560 - RC RC2 Bluetooth Serial Bridge
+Mega 2560 - GPS M9N + IR 
 * RC3 sentences
   * IR non contact thermometer for rear tire temperature
   * U-blox NEO-M9N - 25 Hz 
@@ -33,9 +33,7 @@ Mega 2560 - RC RC2 Bluetooth Serial Bridge
   * BNO080 IMU - Depreciated, reading from lean angle sensor on bike
   * U-blox NEO-M8N - 18 Hz 
 
-Uno - Dedicated Canbus Logger
-* MCP2515 
-  * Logs all packets to SD card 
+Uno - Unchanged
 
 OBDLink MX
 * Used to Send canbus packets to RC via BT ELM327
@@ -44,10 +42,7 @@ Dual transmitter sources for gps redundancy
 
 ### Version 2.5 - ELM327, RC3, RRT BLE
 
-Mega 2560 - GPS M9N + IR
-* RC3 sentences
-  * IR non contact thermometer for rear tire temperature
-  * U-blox NEO-M9N - 25 Hz 
+Mega 2560 - GPS M9N + IR - Unchanged
 
 Mega 2560 - GPS M8N
 * RC3 sentences
