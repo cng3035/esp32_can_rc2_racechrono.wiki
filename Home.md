@@ -1,12 +1,12 @@
 [Racechrono Spreadsheet](https://docs.google.com/spreadsheets/d/1Tn1NUKs-iS0VNayEWnzZ38CHXNaqZsz723aXRCn4e_U/edit?usp=sharing)
 
 Bare Bones
-[M9N Ublox (M9N-5883)](https://www.amazon.com/gp/product/B08TB17BK7/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B08TB17BK7&linkCode=as2&tag=regressiontesting-20&linkId=c92bc444d8ec6e1d04ca994fad6fe632)
-25Hz GPS with compass
-Alternative: [SAM-M8Q](https://amzn.to/3EI2jjI)
-Inexpensive 18hz GPS
-[HC-05](https://amzn.to/3EIYF9r)
-Used to transmit the GPS / RC2 / RC3 data to RaceChrono
+* [M9N Ublox (M9N-5883)](https://www.amazon.com/gp/product/B08TB17BK7/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B08TB17BK7&linkCode=as2&tag=regressiontesting-20&linkId=c92bc444d8ec6e1d04ca994fad6fe632)
+* 25Hz GPS with compass
+* Alternative: [SAM-M8Q](https://amzn.to/3EI2jjI)
+* Inexpensive 18hz GPS
+* [HC-05](https://amzn.to/3EIYF9r)
+* Used to transmit the GPS / RC2 / RC3 data to RaceChrono
 
 Light Build (Everything in Bare Bones Build plus)
 Arduino Mega / [Clone](https://amzn.to/3o2R6V4)
