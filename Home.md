@@ -1,8 +1,8 @@
-#Intro
+# Intro
 
 I think that paying $1000 dollars for a datalogger is excessive
 
-#Goals
+# Goals
 
 * The BMW S1000XR has a canbus network.
   * I would like to send that data to Racechrono
