@@ -3,7 +3,7 @@
 The typical choice for canbus datalogging involves either a custom ecu, dashboard or external lap timer with ECU input.<br>
 I think that paying ~$1k for an AIM Solo 2 DL (with cable, mount, and taxes) is excessive
 
-## Source / Input
+## Data Source
 
 * The BMW S1000XR has a canbus network.
 * The PIDs that I care about fire at 100 Hz (or every 10 ms).
