@@ -9,7 +9,7 @@ Here are some reasons why none of the above choices works in my case:
 * The datalogging system should be extensible with low cost commodity sensors.
 * I would like to review data immediately at the track with minimal infrastructure
 
-Luckily if you design your solution carefully, [Racechrono](https://racechrono.com/), can be a low cost, high data rate and multisensor solution.
+If you design your solution carefully, [Racechrono](https://racechrono.com/), can be a low cost, high data rate and multisensor solution.
 
 ## Data Source
 
