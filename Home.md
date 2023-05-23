@@ -8,7 +8,9 @@ None of the choices above are appealing in my case:
   * A custom ECU and dashboard will not be available for my motorcycle, provide good value financially or be quick to implement
 * I think that paying ~$1k for an AIM Solo 2 DL (with cable, mount, and taxes) is excessive.
 * The datalogging system should be extensible with low cost commodity sensors.
+  * The AIM vendor lock-in for software and hardware (smartycam, linear travel sensor, lack of non contact thermometer) is not appealing
 * I would like to review data immediately at the track with minimal infrastructure
+  * Don't want to be forced to lug a laptop around just to see a simple graph.
 
 If you design your solution carefully, [Racechrono](https://racechrono.com/), can be a low cost, high data rate and multisensor substitute.
 
