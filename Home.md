@@ -13,15 +13,16 @@ If you design your solution carefully, [Racechrono](https://racechrono.com/), ca
 
 ## Data Source
 
-* The BMW S1000XR has a canbus network.
-* The PIDs that I care about fire at 100 Hz (or every 10 ms).
+* The BMW S1000XR has a canbus network that is easy to access and has all the data we need.
+* The canbus packets / PIDs that I care about fire at 100 Hz (or every 10 ms).
 
 ## Goals
 
-* I would like to send select canbus packet bytes as calculated channels to Racechrono
+* I would like to send specific canbus packet bytes as calculated channels to Racechrono
 * I'd like to capture all the PIDs without rate limiting / missing packets.
-*
-  * The system should be extensible with low cost commodity sensors
+  * There are 3 PIDs that are 100Hz
+  * There is 1 PID that is 5Hz
+  * This means that I need a 305Hz aggregate sampling rate
 
 
 
