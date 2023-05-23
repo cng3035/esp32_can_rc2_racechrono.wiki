@@ -12,7 +12,7 @@ None of the choices above are appealing in my case:
 * I would like to review data immediately at the track with minimal infrastructure
   * Don't want to be forced to lug a laptop around just to see a simple graph.
 
-If you design your solution carefully, [Racechrono](https://racechrono.com/), can be a low cost, high data rate and multisensor substitute.
+If you design your solution carefully, [Racechrono](https://racechrono.com/), can be a low cost, high data rate and multisensor alternative.
 
 ## Data Source
 
