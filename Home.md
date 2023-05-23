@@ -2,7 +2,7 @@
 
 The typical choice for motorcycle datalogging involves either a custom ecu, dashboard or external lap timer with ECU input.<br>
 
-Here are some reasons why none of the above choices works in my case:
+None of the choices above are appealing in my case:
 
 * I'm not a frequent track rider, don't have a track only motorcycle and am extremely cost conscious.
 * I think that paying ~$1k for an AIM Solo 2 DL (with cable, mount, and taxes) is excessive.
