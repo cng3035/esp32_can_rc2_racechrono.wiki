@@ -1,4 +1,7 @@
 # Version 1 - ELM327, RC3
+Acceptable start. Was mounted on the tail and wobbled a ton.
+
+No redundancy for gps data
 
 ## Mega 2560 - RC RC2 Bluetooth Serial Bridge
 * RC3 sentences
@@ -12,8 +15,7 @@
 ## OBDLink MX
 * Used to Send canbus packets to RC via BT ELM327
 
-Acceptable start. Was mounted on the tail and wobbled a ton.
-No redundancy for gps data
+
 
 # Version 2 - ELM327, RC3
 
