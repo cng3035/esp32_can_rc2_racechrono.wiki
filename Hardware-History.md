@@ -1,6 +1,5 @@
 # Version 1 - ELM327, RC3
-Acceptable start. Was mounted on the tail and wobbled a ton.
-
+Acceptable start. Was mounted on the tail and wobbled a ton.<br>
 No redundancy for gps data
 
 ## Mega 2560 - RC RC2 Bluetooth Serial Bridge
