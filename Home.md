@@ -6,7 +6,7 @@ None of the choices above are appealing in my case:
 
 * I'm not a frequent track rider, don't have a track only motorcycle and am extremely cost conscious.
   * A custom ECU and dashboard will not be available for my motorcycle, provide good value financially or be quick to implement
-* I think that paying ~$1k for an AIM Solo 2 DL (with cable, mount, and taxes) is excessive.
+* Paying ~$1k for an AIM Solo 2 DL (with cable, mount, and taxes) provides me relative poor value for hardware.
 * The datalogging system should be extensible with low cost commodity sensors.
   * The AIM vendor lock-in for software and hardware (smartycam, linear travel sensor, lack of non contact thermometer) is not appealing
 * I would like to review data immediately at the track with minimal infrastructure
