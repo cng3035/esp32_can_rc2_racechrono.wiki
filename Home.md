@@ -1,6 +1,6 @@
 # Intro
 
-The typical choice for canbus datalogging involves either a custom ecu, dashboard or external lap timer with ECU input.<br>
+The typical choice for motorcycle datalogging involves either a custom ecu, dashboard or external lap timer with ECU input.<br>
 I think that paying ~$1k for an AIM Solo 2 DL (with cable, mount, and taxes) is excessive
 
 ## Data Source
