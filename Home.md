@@ -5,7 +5,7 @@ The typical choice for motorcycle datalogging involves either a custom ecu, dash
 Here are some reasons why none of the above choices works in my case:
 
 * I'm not a frequent track rider, don't have a track only motorcycle and am extremely cost conscious.
-* I think that paying ~k for an AIM Solo 2 DL (with cable, mount, and taxes) is excessive.
+* I think that paying ~$1k for an AIM Solo 2 DL (with cable, mount, and taxes) is excessive.
 * The datalogging system should be extensible with low cost commodity sensors.
 * I would like to review data immediately at the track with minimal infrastructure
 
