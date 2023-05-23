@@ -1,6 +1,6 @@
 # Intro
 
-I think that paying $1000 dollars for a datalogger is excessive
+I think that paying ~$1k (solo 2 dl) for a datalogger is excessive
 
 # Goals
 
