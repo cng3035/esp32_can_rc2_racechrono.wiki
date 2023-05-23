@@ -10,11 +10,10 @@ I think that paying ~$1k for an AIM Solo 2 DL (with cable, mount, and taxes) is 
 
 ## Goals
 
-* I would like to send select values to Racechrono
-
-## Output
-
+* I would like to send select channels to Racechrono
 * I'd like to capture all the PIDs without rate limiting / missing packets.
 * I would like to review data immediately at the track with minimal infrastructure
   * The system should be extensible with low cost commodity sensors
+
+
 
