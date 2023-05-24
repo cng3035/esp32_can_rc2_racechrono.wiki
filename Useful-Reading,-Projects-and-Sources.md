@@ -1,4 +1,4 @@
-# S1000 PIDS
+# S1000 Canbus IDs
 [Racechrono Spreadsheet](https://docs.google.com/spreadsheets/d/1Tn1NUKs-iS0VNayEWnzZ38CHXNaqZsz723aXRCn4e_U/edit?usp=sharing)
 
 # Useful Reading / Sources:
