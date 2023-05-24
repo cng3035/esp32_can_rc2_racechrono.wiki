@@ -6,7 +6,7 @@ None of the choices above are appealing in my case:
 
 * I'm not a frequent track rider, don't have a track only motorcycle and am extremely cost conscious.
   * A custom ECU and dashboard will not be available for my motorcycle, provide good value financially or be quick to implement
-* Paying ~$1k for an AIM Solo 2 DL (with cable, mount, and taxes) provides me relative poor value for hardware.
+* Paying ~$1k for an AIM Solo 2 DL (with cable, mount, and taxes) provides me relative poor cost for hardware (value).
   * Only 10Hz GPS
   * Possibly 2000hz sum sampling rate.
 * The datalogging system should be extensible with low cost commodity sensors.
