@@ -24,9 +24,9 @@ If you design your solution carefully, [Racechrono](https://racechrono.com/), ca
 ## Goals
 
 * I would like to send specific canbus packet bytes as calculated channels to Racechrono
-* I'd like to capture all the PIDs without rate limiting / missing packets.
-  * There are 3 PIDs that are 100Hz
-  * There is 1 PID that is 5Hz
+* I'd like to capture all the IDs without rate limiting / missing packets.
+  * There are 3 IDs that are 100Hz
+  * There is 1 ID that is 5Hz
   * This means that I need a 305Hz aggregate sampling rate
 
 
